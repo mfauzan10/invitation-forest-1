@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fauzan &amp; Kinanthi</title>
+<meta name="claude:search" content="Undangan pernikahan digital bertema hutan. Tamu membuka undangan, melihat mempelai, jadwal, kisah, hadiah, dan menulis ucapan untuk dikirim lewat WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10241b;--deep:#081610;--moss:#1c3a2a;--fog:#e8eedf;--sage:#a9bfa0;--gold:#e6bd6a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fog);font:19px/1.6 "Cormorant Garamond",Georgia,serif;text-align:center}
+section{max-width:34rem;margin:auto;padding:3.5rem 1.4rem}
+h1,h2,h3{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold);margin:.2em 0;line-height:1.2}
+h1{font-size:clamp(3.4rem,17vw,5.5rem)}h2{font-size:2.8rem}h3{font-size:2.1rem}
+a,button{display:inline-block;font:600 1rem "Cormorant Garamond",serif;background:var(--gold);color:var(--deep);border:0;border-radius:99px;padding:.6rem 1.4rem;margin:.3rem;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--fog);outline-offset:2px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;padding:3rem 1rem 11rem;background:radial-gradient(circle at 50% 18%,#45684b,var(--moss) 35%,var(--deep))}
+.hero>.teks{position:relative;z-index:2}
+.pines{position:absolute;bottom:0;left:0;right:0;height:13rem;background:var(--c);clip-path:polygon(0 100%,0 45%,6% 20%,11% 62%,17% 5%,24% 66%,30% 35%,36% 75%,43% 48%,50% 82%,58% 50%,64% 74%,70% 25%,76% 65%,83% 0,90% 60%,95% 30%,100% 50%,100% 100%)}
+.p1{--c:#27483400;--c:#274834;height:16rem;transform:scaleX(-1)}.p2{--c:var(--bg);height:10rem}
+.fly{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 4px #e6bd6a88;animation:f 6s ease-in-out infinite alternate}
+@keyframes f{to{transform:translate(20px,-30px);opacity:.2}}
+@media(prefers-reduced-motion:reduce){.fly{animation:none}}
+.arch{border:1px solid #a9bfa055;border-radius:12rem 12rem 1rem 1rem;background:var(--moss);padding:3.5rem 1.2rem 1.8rem;margin:1.5rem 0}
+.plain{border-radius:1rem;padding-top:1.5rem}
+.date{font-size:4rem;color:var(--gold);line-height:1}
+.count{display:flex;justify-content:center;gap:1.2rem;margin:1rem}.count b{display:block;font-size:2rem;color:var(--gold)}
+.story{text-align:left;border-left:2px solid var(--sage);padding-left:1.2rem}.story h3{margin-bottom:0}.story small{color:var(--sage)}
+input,select,textarea{width:100%;margin:.35rem 0;padding:.7rem;border-radius:.6rem;border:1px solid var(--sage);background:var(--deep);color:var(--fog);font:inherit}
+.num{font-size:1.8rem;letter-spacing:.05em}
+[hidden]{display:none!important}
+
+.moon{position:absolute;top:7%;right:10%;width:5rem;height:5rem;border-radius:50%;background:#f6edc9;box-shadow:0 0 60px 25px #f6edc955;animation:naik 3s ease-out both}
+#hutan,#hutan svg{position:absolute;inset:0;width:100%;height:100%}
+.pohon{transform-box:fill-box;transform-origin:50% 100%;animation:goyang 5s ease-in-out infinite alternate}
+.lapis{transition:transform .25s ease-out}
+.mist{position:absolute;bottom:8%;left:-50%;width:200%;height:7rem;background:radial-gradient(ellipse,#cfe0cc40,transparent 65%);animation:kabut 14s ease-in-out infinite alternate;z-index:1}
+.m2{bottom:0;animation-duration:19s;animation-direction:alternate-reverse}
+.teks{text-shadow:0 2px 10px #000}.teks>*{animation:naik 1.4s ease-out both}
+.teks>:nth-child(2){animation-delay:.4s}.teks>:nth-child(3){animation-delay:.8s}.teks>:nth-child(n+4){animation-delay:1.2s}
+#udara{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.muncul{opacity:0;transform:translateY(50px) scale(.94);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.muncul.tampak{opacity:1;transform:none}
+.tirai{position:fixed;top:-5%;bottom:-5%;width:58%;z-index:9;background:var(--deep);transition:transform 1.3s cubic-bezier(.7,0,.3,1);overflow:visible}
+.kiri{left:0;transform:translateX(-125%)}.kanan{right:0;transform:translateX(125%)}.tutup .tirai{transform:none}
+.tirai i{position:absolute;width:5rem;height:2.6rem;border-radius:100% 0;animation:goyang 3s ease-in-out infinite alternate}
+@keyframes naik{from{opacity:0;transform:translateY(40px)}}
+@keyframes goyang{from{transform:rotate(-1.8deg)}to{transform:rotate(1.8deg)}}
+@keyframes kabut{to{transform:translateX(25%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="moon"></div><div id="hutan"></div><div class="mist"></div><div class="mist m2"></div>
+  <div class="teks">
+    <p>The Wedding of</p>
+    <h1>Fauzan<br>&amp;<br>Kinanthi</h1>
+    <p>Sabtu, 12 Desember 2026</p>
+    <p>Kepada Yth. Bapak/Ibu/Saudara/i<br><strong>Tamu Undangan</strong></p>
+    <button id="open">Buka Undangan</button>
+    <p><small>Mohon maaf apabila ada kesalahan penulisan nama/gelar</small></p>
+  </div>
+</header>
+
+<main id="isi" hidden>
+<section>
+  <h2>F &amp; K</h2>
+  <p>Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir</p>
+  <p>QS Ar Rum 21</p>
+</section>
+<section>
+  <h2>Groom &amp; Bride</h2>
+  <p><strong>Assalamu’alaikum Warahmatullaahi Wabarakaatuh</strong></p>
+  <p>Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Ya Allah semoga ridho-Mu tercurah mengiringi pernikahan kami</p>
+  <div class="arch"><h3>Fauzan</h3><p><strong>Muhammad Fauzan, S.Kom.</strong><br>Putra Kedua dari Bapak Widjiono dan Ibu Suhartatik (almh)</p></div>
+  <div class="arch"><h3>Kinanthi</h3><p><strong>Kinanthi Sukma Wening, S.Stat.</strong><br>Putri Kedua dari Bapak Hadi Mulyo dan Ibu Maya Prasetyawati Dyah Ratnaningrum (almh)</p></div>
+</section>
+<section>
+  <h2>Save the Date</h2>
+  <div class="count" id="count"></div>
+  <a target="_blank" rel="noopener" href="https://www.google.com/calendar/render?action=TEMPLATE&amp;text=Resepsi%20Fauzan%20%26%20Kinanthi&amp;dates=20261212T060000Z%2F20261212T080000Z&amp;location=Jl.%20Tanjung%2C%20Dandong%2C%20Srengat%2C%20Blitar">Simpan ke Kalender</a>
+  <p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i, untuk menghadiri acara pernikahan kami:</p>
+  <div class="arch"><h3>Akad</h3><p>Sabtu</p><div class="date">5</div><p>Desember 2026<br>Pukul 08.00 - 09.00 WIB</p><p><strong>Marwah Tirta and Resto 3</strong><br>Jl. Raya Kediri-Pare, Desa Adan-Adan, Kec. Gurah, Kab. Blitar</p><a href="https://share.google/UNPJGyUdTGnhkwKV0" target="_blank" rel="noopener">Google Maps</a></div>
+  <div class="arch"><h3>Resepsi</h3><p>Sabtu</p><div class="date">12</div><p>Desember 2026<br>Pukul 13.00 - 15.00 WIB</p><p><strong>Rumah Mempelai Pria</strong><br>Jl. Tanjung, Kel. Dandong, Kec. Srengat, Kab. Blitar</p><a href="https://maps.app.goo.gl/9bi3gN3wfXskWNvBA" target="_blank" rel="noopener">Google Maps</a></div>
+</section>
+<section>
+  <h2>Love Story</h2>
+  <div class="story">
+    <h3>Where It Began</h3><small>Juni 2018</small><p>Semuanya berawal dari ruang kelas yang sama di bangku kuliah pada tahun 2018. Awalnya kami hanya sebatas teman sekelas yang saling mengenal lewat tugas dan diskusi, tanpa pernah menyangka bahwa pertemuan sederhana itu akan menjadi awal dari perjalanan panjang kami.</p>
+    <h3>Two Hearts, One Path</h3><small>Mei 2019</small><p>Obrolan ringan berubah menjadi rasa nyaman yang sulit diabaikan. Pada Mei 2019, kami memutuskan untuk melangkah lebih dekat dan resmi menjalin ikatan, sepakat untuk saling menemani serta bertumbuh bersama.</p>
+    <h3>The Promise</h3><small>26 April 2026</small><p>Tujuh tahun kebersamaan mengajarkan kami arti kesabaran, kompromi, dan ketulusan dalam menjaga satu sama lain. Setelah penantian panjang, pada 26 April 2026 niat baik itu akhirnya terucap di hadapan keluarga, meneguhkan langkah kami menuju tujuan yang lebih pasti.</p>
+    <h3>Forever Begins</h3><small>05 Desember 2026</small><p>Kini, kami sampai pada satu titik ketika dua perjalanan akan disatukan dalam sebuah ikatan pernikahan. Bukan karena perjalanan kami telah sempurna, melainkan karena kami siap untuk terus belajar, bertumbuh, dan menjalani kehidupan bersama.</p>
+  </div>
+</section>
+<section>
+  <h2>Gift</h2>
+  <p>Kehadiran Anda merupakan hadiah terindah. Namun, apabila Anda hendak memberikan tanda kasih kepada kami, dapat melalui fitur di bawah ini.</p>
+  <div class="arch plain">Bank Mandiri<div class="num">1710011734236</div>Alhimny Yusril Huda<br><button data-copy="1710011734236">Salin nomor</button></div>
+  <div class="arch plain">Bank Jatim<div class="num">0053566171</div>Alhimny Yusril Huda<br><button data-copy="0053566171">Salin nomor</button></div>
+</section>
+<section>
+  <h2>Ucapan</h2>
+  <p>Berikan doa &amp; ucapan terbaik</p>
+  <input id="nama" aria-label="Nama Anda" placeholder="Nama Anda">
+  <select id="hadir" aria-label="Konfirmasi kehadiran"><option>Hadir</option><option>Tidak Hadir</option><option>Masih Ragu</option></select>
+  <textarea id="pesan" aria-label="Ucapan" placeholder="Tulis ucapan" rows="3"></textarea>
+  <button id="kirim">Kirim lewat WhatsApp</button>
+</section>
+<section><h2>Thank You</h2><h3>Fauzan &amp; Kinanthi</h3></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+$('open').onclick=function(){$('isi').hidden=false;$('isi').scrollIntoView({behavior:'smooth'})};
+function tick(){
+  var s=Math.floor((new Date('2026-12-12T13:00:00+07:00')-Date.now())/1000);
+  if(s<=0){$('count').textContent='Acara telah berlangsung. Terima kasih atas doa restunya.';return}
+  var v=[[Math.floor(s/86400),'Hari'],[Math.floor(s/3600)%24,'Jam'],[Math.floor(s/60)%60,'Menit'],[s%60,'Detik']];
+  $('count').innerHTML=v.map(function(x){return '<span><b>'+x[0]+'</b>'+x[1]+'</span>'}).join('');
+}
+tick();setInterval(tick,1000);
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.onclick=function(){
+    var fail=function(){b.textContent='Tekan lama nomor untuk menyalin'};
+    try{navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Berhasil disalin'},fail)}catch(e){fail()}
+  };
+});
+$('kirim').onclick=function(){
+  var t='Ucapan untuk Fauzan & Kinanthi\nNama: '+$('nama').value+'\nKehadiran: '+$('hadir').value+'\n'+$('pesan').value;
+  window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener');
+};
+</script>
+<canvas id="udara" aria-hidden="true"></canvas><div class="tirai kiri" aria-hidden="true"></div><div class="tirai kanan" aria-hidden="true"></div>
+<script>
+var diam=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var svg='<svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">';
+[['#3b664b',620,11,150],['#274a36',690,8,200],['#10241b',770,6,240]].forEach(function(l,n){
+  svg+='<g class="lapis" data-d="'+(n+1)*7+'"><path fill="'+l[0]+'" d="M-40 '+(l[1]-10)+'Q200 '+(l[1]-50)+' 440 '+l[1]+'V850H-40Z"/>';
+  for(var i=0;i<l[2];i++){
+    var x=i*400/(l[2]-1)+(Math.random()*30-15),t=l[3]*(.65+Math.random()*.5),y=l[1],d='M'+x+' '+(y-t);
+    if(n==2&&i>0&&i<l[2]-1)t*=.45,d='M'+x+' '+(y-t);
+    for(var k=1;k<=4;k++)d+='L'+(x+t*.07*k)+' '+(y-t+t*k/4)+'L'+(x+t*.025*k)+' '+(y-t+t*k/4-5);
+    for(k=4;k>=1;k--)d+='L'+(x-t*.025*k)+' '+(y-t+t*k/4-5)+'L'+(x-t*.07*k)+' '+(y-t+t*k/4);
+    svg+='<path class="pohon" style="animation-delay:-'+Math.random()*5+'s" fill="'+l[0]+'" d="'+d+'Z"/>';
+  }
+  svg+='</g>';
+});
+$('hutan').innerHTML=svg+'</svg>';
+function geser(x){document.querySelectorAll('.lapis').forEach(function(g){g.style.transform='translateX('+x*g.dataset.d+'px)'})}
+if(!diam)addEventListener('pointermove',function(e){geser(e.clientX/innerWidth-.5)});
+document.querySelectorAll('.tirai').forEach(function(t,s){
+  for(var i=0;i<70;i++){var f=document.createElement('i');
+    f.style.cssText=(s?'left':'right')+':'+(Math.random()*108-14)+'%;top:'+Math.random()*98+'%;background:hsl('+(95+Math.random()*50)+' 35% '+(16+Math.random()*22)+'%);rotate:'+Math.random()*360+'deg';
+    t.appendChild(f)}
+});
+$('open').onclick=function(){
+  var buka=function(){$('isi').hidden=false;$('isi').scrollIntoView();document.body.classList.remove('tutup')};
+  if(diam)return buka();
+  document.body.classList.add('tutup');setTimeout(buka,1500);
+};
+var io=new IntersectionObserver(function(a){a.forEach(function(e){if(e.isIntersecting){e.target.classList.add('tampak');io.unobserve(e.target)}})});
+if(!diam)document.querySelectorAll('main h2,main section>p,.arch,.story>*,.count').forEach(function(e){e.classList.add('muncul');io.observe(e)});
+var c=$('udara'),g=c.getContext('2d'),W,H,P=[];
+function ukur(){W=c.width=innerWidth;H=c.height=innerHeight}ukur();addEventListener('resize',ukur);
+for(var i=0;i<45;i++)P.push({x:Math.random()*W,y:Math.random()*H,f:Math.random()*7,daun:i<16});
+function gerak(t){
+  g.clearRect(0,0,W,H);
+  P.forEach(function(p){
+    var w=Math.sin(t/900+p.f);
+    if(p.daun){p.y+=.7+p.f/12;p.x+=w*.9;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}
+      g.fillStyle=p.f>3.5?'#9dbb6acc':'#d8a84ecc';g.beginPath();g.ellipse(p.x,p.y,8,3.5*Math.abs(w)+1,w+p.f,0,7);g.fill()}
+    else{p.x+=Math.cos(t/1300+p.f*3)*.5;p.y+=w*.4;p.x=(p.x+W)%W;p.y=(p.y+H)%H;
+      var a=.5+.5*Math.sin(t/400+p.f*5);g.fillStyle='rgba(255,220,120,'+a*.2+')';g.beginPath();g.arc(p.x,p.y,7,0,7);g.fill();
+      g.fillStyle='rgba(255,235,160,'+a+')';g.beginPath();g.arc(p.x,p.y,2,0,7);g.fill()}
+  });
+  requestAnimationFrame(gerak);
+}
+if(!diam)requestAnimationFrame(gerak);
+</script>
+</body>
+</html>
